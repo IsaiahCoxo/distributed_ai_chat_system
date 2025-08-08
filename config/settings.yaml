@@ -1,0 +1,3 @@
+database: finance.db
+ai_model: advisor_model.pkl
+openai_key: YOUR_API_KEY
